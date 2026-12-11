@@ -1,0 +1,12 @@
+<?xml version="1.0" ?>
+<RadiantModule architecture="jd5d00" date="2026 11 11 12:02:50" device="LFCPNX-100" device_int="jd5d80" display_module="Debouncer" display_vendor="latticesemi_custom" family="LFCPNX" gen_platform="Propel" gen_platform_version="2026.1.1.2609180234" generator="ipgen" library="ip" module="debouncer" name="rst_debouncer" operation="Commercial" package="LFG672" package_int="LFG672" partnumber="LFCPNX-100-9LFG672C" source_format="Verilog" speed="9_High-Performance_1.0V" speed_int="12" vendor="latticesemi_custom" version="1.0.0">
+ <Package>
+  <File modified="2026 11 11 12:02:50" name="rtl/rst_debouncer_bb.v" type="black_box_verilog"/>
+  <File modified="2026 11 11 12:02:50" name="rst_debouncer.cfg" type="cfg"/>
+  <File modified="2026 11 11 12:02:50" name="misc/rst_debouncer_tmpl.v" type="template_verilog"/>
+  <File modified="2026 11 11 12:02:50" name="misc/rst_debouncer_tmpl.vhd" type="template_vhdl"/>
+  <File modified="2026 11 11 12:02:50" name="rtl/rst_debouncer.v" type="top_level_verilog"/>
+  <File modified="2026 11 11 12:02:50" name="component.xml" type="IP-XACT_component"/>
+  <File modified="2026 11 11 12:02:50" name="design.xml" type="IP-XACT_design"/>
+ </Package>
+</RadiantModule>

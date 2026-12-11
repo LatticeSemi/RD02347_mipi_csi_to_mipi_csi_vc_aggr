@@ -1,0 +1,1183 @@
+<?xml version="1.0" ?>
+<ipxact:design xmlns:ipxact="http://www.accellera.org/XMLSchema/IPXACT/1685-2014" xmlns:lattice="http://www.latticesemi.com/lattice" xmlns:lsccip="http://www.latticesemi.com/XMLSchema/Radiant/ip">
+    <ipxact:vendor>latticesemi_custom</ipxact:vendor>
+    <ipxact:library>ip</ipxact:library>
+    <ipxact:name>i2c_mux_1to2</ipxact:name>
+    <ipxact:version>1.0.0</ipxact:version>
+    <ipxact:componentInstances>
+        <ipxact:componentInstance>
+            <ipxact:instanceName>i2c_mux_inst</ipxact:instanceName>
+            <ipxact:componentRef library="ip" name="i2c_mux" vendor="latticesemi_custom" version="1.0.0">
+                <ipxact:configurableElementValues>
+                    <ipxact:configurableElementValue referenceId="NUM_CTRL">2</ipxact:configurableElementValue>
+                    <ipxact:configurableElementValue referenceId="NUM_CTRL_LESSTHAN_EQ1">False</ipxact:configurableElementValue>
+                    <ipxact:configurableElementValue referenceId="NUM_CTRL_LESSTHAN_EQ2">True</ipxact:configurableElementValue>
+                    <ipxact:configurableElementValue referenceId="NUM_CTRL_LESSTHAN_EQ3">True</ipxact:configurableElementValue>
+                    <ipxact:configurableElementValue referenceId="NUM_CTRL_LESSTHAN_EQ4">True</ipxact:configurableElementValue>
+                    <ipxact:configurableElementValue referenceId="NUM_CTRL_LESSTHAN_EQ5">True</ipxact:configurableElementValue>
+                    <ipxact:configurableElementValue referenceId="NUM_CTRL_LESSTHAN_EQ6">True</ipxact:configurableElementValue>
+                    <ipxact:configurableElementValue referenceId="NUM_CTRL_LESSTHAN_EQ7">True</ipxact:configurableElementValue>
+                    <ipxact:configurableElementValue referenceId="NUM_CTRL_LESSTHAN_EQ8">True</ipxact:configurableElementValue>
+                    <ipxact:configurableElementValue referenceId="NUM_CTRL_LESSTHAN_EQ9">True</ipxact:configurableElementValue>
+                    <ipxact:configurableElementValue referenceId="NUM_CTRL_LESSTHAN_EQ10">True</ipxact:configurableElementValue>
+                    <ipxact:configurableElementValue referenceId="NUM_CTRL_LESSTHAN_EQ11">True</ipxact:configurableElementValue>
+                    <ipxact:configurableElementValue referenceId="NUM_CTRL_LESSTHAN_EQ12">True</ipxact:configurableElementValue>
+                    <ipxact:configurableElementValue referenceId="NUM_CTRL_LESSTHAN_EQ13">True</ipxact:configurableElementValue>
+                    <ipxact:configurableElementValue referenceId="NUM_CTRL_LESSTHAN_EQ14">True</ipxact:configurableElementValue>
+                    <ipxact:configurableElementValue referenceId="NUM_CTRL_LESSTHAN_EQ15">True</ipxact:configurableElementValue>
+                    <ipxact:configurableElementValue referenceId="NUM_REG_ADDR">2</ipxact:configurableElementValue>
+                </ipxact:configurableElementValues>
+            </ipxact:componentRef>
+        </ipxact:componentInstance>
+    </ipxact:componentInstances>
+    <ipxact:adHocConnections>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.clk_i</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="clk_i"/>
+                <ipxact:externalPortReference portRef="clk_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.rst_n_i</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="rst_n_i"/>
+                <ipxact:externalPortReference portRef="rst_n_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.tgt_irq_i</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="tgt_irq_i"/>
+                <ipxact:externalPortReference portRef="tgt_irq_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_irq0_i</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_irq0_i"/>
+                <ipxact:externalPortReference portRef="ctrl_irq0_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_irq1_i</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_irq1_i"/>
+                <ipxact:externalPortReference portRef="ctrl_irq1_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_irq2_i</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_irq2_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_irq3_i</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_irq3_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_irq4_i</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_irq4_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_irq5_i</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_irq5_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_irq6_i</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_irq6_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_irq7_i</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_irq7_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_irq8_i</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_irq8_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_irq9_i</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_irq9_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_irq10_i</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_irq10_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_irq11_i</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_irq11_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_irq12_i</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_irq12_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_irq13_i</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_irq13_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_irq14_i</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_irq14_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_irq15_i</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_irq15_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.tgt_psel_o</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="tgt_psel_o"/>
+                <ipxact:externalPortReference portRef="tgt_psel_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.tgt_paddr_o</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="tgt_paddr_o"/>
+                <ipxact:externalPortReference portRef="tgt_paddr_o">
+                    <ipxact:partSelect>
+                        <ipxact:range>
+                            <ipxact:left>5</ipxact:left>
+                            <ipxact:right>0</ipxact:right>
+                        </ipxact:range>
+                    </ipxact:partSelect>
+                </ipxact:externalPortReference>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.tgt_pwdata_o</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="tgt_pwdata_o"/>
+                <ipxact:externalPortReference portRef="tgt_pwdata_o">
+                    <ipxact:partSelect>
+                        <ipxact:range>
+                            <ipxact:left>31</ipxact:left>
+                            <ipxact:right>0</ipxact:right>
+                        </ipxact:range>
+                    </ipxact:partSelect>
+                </ipxact:externalPortReference>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.tgt_pwrite_o</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="tgt_pwrite_o"/>
+                <ipxact:externalPortReference portRef="tgt_pwrite_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.tgt_penable_o</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="tgt_penable_o"/>
+                <ipxact:externalPortReference portRef="tgt_penable_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.tgt_pslverr_i</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="tgt_pslverr_i"/>
+                <ipxact:externalPortReference portRef="tgt_pslverr_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.tgt_pready_i</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="tgt_pready_i"/>
+                <ipxact:externalPortReference portRef="tgt_pready_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.tgt_prdata_i</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="tgt_prdata_i"/>
+                <ipxact:externalPortReference portRef="tgt_prdata_i">
+                    <ipxact:partSelect>
+                        <ipxact:range>
+                            <ipxact:left>31</ipxact:left>
+                            <ipxact:right>0</ipxact:right>
+                        </ipxact:range>
+                    </ipxact:partSelect>
+                </ipxact:externalPortReference>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_psel0_o</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_psel0_o"/>
+                <ipxact:externalPortReference portRef="ctrl_psel0_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_paddr0_o</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_paddr0_o"/>
+                <ipxact:externalPortReference portRef="ctrl_paddr0_o">
+                    <ipxact:partSelect>
+                        <ipxact:range>
+                            <ipxact:left>5</ipxact:left>
+                            <ipxact:right>0</ipxact:right>
+                        </ipxact:range>
+                    </ipxact:partSelect>
+                </ipxact:externalPortReference>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_pwdata0_o</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_pwdata0_o"/>
+                <ipxact:externalPortReference portRef="ctrl_pwdata0_o">
+                    <ipxact:partSelect>
+                        <ipxact:range>
+                            <ipxact:left>31</ipxact:left>
+                            <ipxact:right>0</ipxact:right>
+                        </ipxact:range>
+                    </ipxact:partSelect>
+                </ipxact:externalPortReference>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_pwrite0_o</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_pwrite0_o"/>
+                <ipxact:externalPortReference portRef="ctrl_pwrite0_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_penable0_o</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_penable0_o"/>
+                <ipxact:externalPortReference portRef="ctrl_penable0_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_pslverr0_i</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_pslverr0_i"/>
+                <ipxact:externalPortReference portRef="ctrl_pslverr0_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_pready0_i</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_pready0_i"/>
+                <ipxact:externalPortReference portRef="ctrl_pready0_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_prdata0_i</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_prdata0_i"/>
+                <ipxact:externalPortReference portRef="ctrl_prdata0_i">
+                    <ipxact:partSelect>
+                        <ipxact:range>
+                            <ipxact:left>31</ipxact:left>
+                            <ipxact:right>0</ipxact:right>
+                        </ipxact:range>
+                    </ipxact:partSelect>
+                </ipxact:externalPortReference>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_psel1_o</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_psel1_o"/>
+                <ipxact:externalPortReference portRef="ctrl_psel1_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_paddr1_o</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_paddr1_o"/>
+                <ipxact:externalPortReference portRef="ctrl_paddr1_o">
+                    <ipxact:partSelect>
+                        <ipxact:range>
+                            <ipxact:left>5</ipxact:left>
+                            <ipxact:right>0</ipxact:right>
+                        </ipxact:range>
+                    </ipxact:partSelect>
+                </ipxact:externalPortReference>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_pwdata1_o</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_pwdata1_o"/>
+                <ipxact:externalPortReference portRef="ctrl_pwdata1_o">
+                    <ipxact:partSelect>
+                        <ipxact:range>
+                            <ipxact:left>31</ipxact:left>
+                            <ipxact:right>0</ipxact:right>
+                        </ipxact:range>
+                    </ipxact:partSelect>
+                </ipxact:externalPortReference>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_pwrite1_o</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_pwrite1_o"/>
+                <ipxact:externalPortReference portRef="ctrl_pwrite1_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_penable1_o</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_penable1_o"/>
+                <ipxact:externalPortReference portRef="ctrl_penable1_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_pslverr1_i</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_pslverr1_i"/>
+                <ipxact:externalPortReference portRef="ctrl_pslverr1_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_pready1_i</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_pready1_i"/>
+                <ipxact:externalPortReference portRef="ctrl_pready1_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_prdata1_i</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_prdata1_i"/>
+                <ipxact:externalPortReference portRef="ctrl_prdata1_i">
+                    <ipxact:partSelect>
+                        <ipxact:range>
+                            <ipxact:left>31</ipxact:left>
+                            <ipxact:right>0</ipxact:right>
+                        </ipxact:range>
+                    </ipxact:partSelect>
+                </ipxact:externalPortReference>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_psel2_o</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_psel2_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_paddr2_o</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_paddr2_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_pwdata2_o</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_pwdata2_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_pwrite2_o</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_pwrite2_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_penable2_o</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_penable2_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_pslverr2_i</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_pslverr2_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_pready2_i</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_pready2_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_prdata2_i</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_prdata2_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_psel3_o</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_psel3_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_paddr3_o</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_paddr3_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_pwdata3_o</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_pwdata3_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_pwrite3_o</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_pwrite3_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_penable3_o</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_penable3_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_pslverr3_i</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_pslverr3_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_pready3_i</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_pready3_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_prdata3_i</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_prdata3_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_psel4_o</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_psel4_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_paddr4_o</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_paddr4_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_pwdata4_o</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_pwdata4_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_pwrite4_o</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_pwrite4_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_penable4_o</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_penable4_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_pslverr4_i</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_pslverr4_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_pready4_i</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_pready4_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_prdata4_i</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_prdata4_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_psel5_o</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_psel5_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_paddr5_o</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_paddr5_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_pwdata5_o</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_pwdata5_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_pwrite5_o</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_pwrite5_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_penable5_o</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_penable5_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_pslverr5_i</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_pslverr5_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_pready5_i</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_pready5_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_prdata5_i</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_prdata5_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_psel6_o</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_psel6_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_paddr6_o</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_paddr6_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_pwdata6_o</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_pwdata6_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_pwrite6_o</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_pwrite6_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_penable6_o</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_penable6_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_pslverr6_i</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_pslverr6_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_pready6_i</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_pready6_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_prdata6_i</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_prdata6_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_psel7_o</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_psel7_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_paddr7_o</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_paddr7_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_pwdata7_o</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_pwdata7_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_pwrite7_o</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_pwrite7_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_penable7_o</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_penable7_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_pslverr7_i</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_pslverr7_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_pready7_i</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_pready7_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_prdata7_i</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_prdata7_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_psel8_o</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_psel8_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_paddr8_o</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_paddr8_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_pwdata8_o</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_pwdata8_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_pwrite8_o</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_pwrite8_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_penable8_o</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_penable8_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_pslverr8_i</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_pslverr8_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_pready8_i</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_pready8_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_prdata8_i</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_prdata8_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_psel9_o</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_psel9_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_paddr9_o</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_paddr9_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_pwdata9_o</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_pwdata9_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_pwrite9_o</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_pwrite9_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_penable9_o</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_penable9_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_pslverr9_i</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_pslverr9_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_pready9_i</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_pready9_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_prdata9_i</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_prdata9_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_psel10_o</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_psel10_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_paddr10_o</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_paddr10_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_pwdata10_o</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_pwdata10_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_pwrite10_o</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_pwrite10_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_penable10_o</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_penable10_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_pslverr10_i</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_pslverr10_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_pready10_i</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_pready10_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_prdata10_i</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_prdata10_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_psel11_o</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_psel11_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_paddr11_o</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_paddr11_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_pwdata11_o</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_pwdata11_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_pwrite11_o</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_pwrite11_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_penable11_o</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_penable11_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_pslverr11_i</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_pslverr11_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_pready11_i</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_pready11_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_prdata11_i</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_prdata11_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_psel12_o</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_psel12_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_paddr12_o</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_paddr12_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_pwdata12_o</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_pwdata12_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_pwrite12_o</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_pwrite12_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_penable12_o</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_penable12_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_pslverr12_i</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_pslverr12_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_pready12_i</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_pready12_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_prdata12_i</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_prdata12_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_psel13_o</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_psel13_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_paddr13_o</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_paddr13_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_pwdata13_o</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_pwdata13_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_pwrite13_o</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_pwrite13_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_penable13_o</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_penable13_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_pslverr13_i</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_pslverr13_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_pready13_i</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_pready13_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_prdata13_i</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_prdata13_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_psel14_o</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_psel14_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_paddr14_o</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_paddr14_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_pwdata14_o</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_pwdata14_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_pwrite14_o</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_pwrite14_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_penable14_o</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_penable14_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_pslverr14_i</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_pslverr14_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_pready14_i</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_pready14_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_prdata14_i</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_prdata14_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_psel15_o</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_psel15_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_paddr15_o</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_paddr15_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_pwdata15_o</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_pwdata15_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_pwrite15_o</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_pwrite15_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_penable15_o</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_penable15_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_pslverr15_i</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_pslverr15_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_pready15_i</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_pready15_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>i2c_mux_1to2.ctrl_prdata15_i</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="i2c_mux_1to2" portRef="ctrl_prdata15_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+    </ipxact:adHocConnections>
+</ipxact:design>

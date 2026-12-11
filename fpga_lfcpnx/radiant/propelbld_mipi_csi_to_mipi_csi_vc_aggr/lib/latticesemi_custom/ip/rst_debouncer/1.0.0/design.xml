@@ -1,0 +1,44 @@
+<?xml version="1.0" ?>
+<ipxact:design xmlns:ipxact="http://www.accellera.org/XMLSchema/IPXACT/1685-2014" xmlns:lattice="http://www.latticesemi.com/lattice" xmlns:lsccip="http://www.latticesemi.com/XMLSchema/Radiant/ip">
+    <ipxact:vendor>latticesemi_custom</ipxact:vendor>
+    <ipxact:library>ip</ipxact:library>
+    <ipxact:name>rst_debouncer</ipxact:name>
+    <ipxact:version>1.0.0</ipxact:version>
+    <ipxact:componentInstances>
+        <ipxact:componentInstance>
+            <ipxact:instanceName>lscc_debouncer_inst</ipxact:instanceName>
+            <ipxact:componentRef library="ip" name="debouncer" vendor="latticesemi_custom" version="1.0.0">
+                <ipxact:configurableElementValues>
+                    <ipxact:configurableElementValue referenceId="CLK_FREQ">125.0</ipxact:configurableElementValue>
+                    <ipxact:configurableElementValue referenceId="DEBOUNCE_CYCLES">2500000</ipxact:configurableElementValue>
+                    <ipxact:configurableElementValue referenceId="DEBOUNCE_CYCLES_MHZ">20.0</ipxact:configurableElementValue>
+                    <ipxact:configurableElementValue referenceId="RESET_CYCLES">125000</ipxact:configurableElementValue>
+                    <ipxact:configurableElementValue referenceId="RESET_CYCLES_MHZ">1.0</ipxact:configurableElementValue>
+                </ipxact:configurableElementValues>
+            </ipxact:componentRef>
+        </ipxact:componentInstance>
+    </ipxact:componentInstances>
+    <ipxact:adHocConnections>
+        <ipxact:adHocConnection>
+            <ipxact:name>rst_debouncer.clk_i</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="rst_debouncer" portRef="clk_i"/>
+                <ipxact:externalPortReference portRef="clk_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>rst_debouncer.rst_n_i</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="rst_debouncer" portRef="rst_n_i"/>
+                <ipxact:externalPortReference portRef="rst_n_i"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>rst_debouncer.rst_n_o</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="rst_debouncer" portRef="rst_n_o"/>
+                <ipxact:externalPortReference portRef="rst_n_o"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+    </ipxact:adHocConnections>
+</ipxact:design>

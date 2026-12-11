@@ -1,0 +1,260 @@
+// SPDX-License-Identifier: GPL-2.0-only
+// Copyright (C) 2026 Lattice Semiconductor Corporation
+//
+// Dual IMX258 to the Lattice CSI-2 virtual-channel aggregator, into Raspberry
+// Pi 5 cam0.
+// Control plane: both IMX258 behind the Lattice I2C mux (target 0x70), one per
+// mux branch (SELECT 0 -> cam0, SELECT 1 -> cam1).
+// Data plane: sensors at 749.25 Mbps/lane (FPGA RX built for 750 Mbps/lane,
+// continuous clock); the FPGA re-tags input 0/1 with its VC and transmits
+// 4 lanes at 1500 Mbps/lane, non-continuous clock, into the RP1 CFE.
+// Sensor lane rate is chosen by the sensor endpoints' link-frequencies:
+// 249750000 (499.5 Mbps), 374625000 (749.25 Mbps), 499500000 (999 Mbps),
+// 597375000 (1194.75 Mbps) or 749250000 (1498.5 Mbps); the authoritative
+// list is link_freq_menu_items[] in lsc_imx258.c. It must match the rate the
+// FPGA RX is built for.
+//
+// config.txt (omitted params keep the defaults):
+//   dtoverlay=lsc-csi-aggr,cam0_2lane,cam1_4lane,aggr_2lane
+//   dtparam=cam0_link_freq=374625000
+//   dtparam=cam1_link_freq=597375000
+//   dtparam=aggr_link_freq=750000000
+//   cam0_2lane / cam0_4lane, cam1_2lane / cam1_4lane
+//     data-lanes on that sensor and its aggregator input.
+//   aggr_2lane / aggr_4lane
+//     data-lanes on the aggregator output and RP1 CFE input.
+//   cam0_link_freq, cam1_link_freq, aggr_link_freq
+//     that endpoint's link-frequencies value, in Hz. Any value the driver
+//     accepts; the overlay does not list them, and does not reprogram the FPGA.
+
+/dts-v1/;
+/plugin/;
+
+/ {
+	compatible = "brcm,bcm2712";
+
+	fragment@0 {
+		target = <&i2c_csi_dsi0>;
+		__overlay__ {
+			#address-cells = <1>;
+			#size-cells = <0>;
+			status = "okay";
+
+			i2c-mux@70 {
+				compatible = "lsc,i2c-mux";
+				reg = <0x70>;
+				#address-cells = <1>;
+				#size-cells = <0>;
+				status = "okay";
+
+				// SELECT 0 -> i2c_ctrl0 -> cam0 -> FPGA input 0
+				i2c@0 {
+					reg = <0>;
+					#address-cells = <1>;
+					#size-cells = <0>;
+
+					imx258_0: sensor@1a {
+						compatible = "lsc,imx258";
+						reg = <0x1a>;
+						clock-frequency = <27000000>;
+						orientation = <2>;
+
+						port {
+							imx258_0_out: endpoint {
+								remote-endpoint = <&aggr_in0>;
+								data-lanes = <1 2 3 4>;
+								clock-lanes = <0>;
+								link-frequencies = /bits/ 64 <374625000>;
+							};
+						};
+					};
+				};
+
+				// SELECT 1 -> i2c_ctrl1 -> cam1 -> FPGA input 1
+				i2c@1 {
+					reg = <1>;
+					#address-cells = <1>;
+					#size-cells = <0>;
+
+					imx258_1: sensor@1a {
+						compatible = "lsc,imx258";
+						reg = <0x1a>;
+						clock-frequency = <27000000>;
+						orientation = <2>;
+
+						port {
+							imx258_1_out: endpoint {
+								remote-endpoint = <&aggr_in1>;
+								data-lanes = <1 2 3 4>;
+								clock-lanes = <0>;
+								link-frequencies = /bits/ 64 <374625000>;
+							};
+						};
+					};
+				};
+			};
+		};
+	};
+
+	// The aggregator has no address on any bus the Pi can see, so it is a
+	// platform device at the root. It is the single source bound to csi0.
+	fragment@1 {
+		target-path = "/";
+		__overlay__ {
+			csi-aggr {
+				compatible = "lsc,csi2-aggr";
+
+				ports {
+					#address-cells = <1>;
+					#size-cells = <0>;
+
+					// lsc,virtual-channel: VC the bitstream tags this
+					// input with (0..3, distinct per input). It
+					// describes the FPGA; changing it does not
+					// reprogram the FPGA.
+					port@0 {
+						reg = <0>;
+						aggr_in0: endpoint {
+							remote-endpoint = <&imx258_0_out>;
+							data-lanes = <1 2 3 4>;
+							lsc,virtual-channel = <0>;
+						};
+					};
+
+					port@1 {
+						reg = <1>;
+						aggr_in1: endpoint {
+							remote-endpoint = <&imx258_1_out>;
+							data-lanes = <1 2 3 4>;
+							lsc,virtual-channel = <1>;
+						};
+					};
+
+					port@2 {
+						reg = <2>;
+						aggr_out: endpoint {
+							remote-endpoint = <&csi0_ep>;
+							data-lanes = <1 2 3 4>;
+							clock-lanes = <0>;
+							clock-noncontinuous;
+							link-frequencies = /bits/ 64 <750000000>;
+						};
+					};
+				};
+			};
+		};
+	};
+
+	fragment@2 {
+		target = <&csi0>;
+		__overlay__ {
+			status = "okay";
+			port {
+				csi0_ep: endpoint {
+					remote-endpoint = <&aggr_out>;
+					data-lanes = <1 2 3 4>;
+					clock-lanes = <0>;
+					clock-noncontinuous;
+				};
+			};
+		};
+	};
+
+	fragment@3 {
+		target = <&imx258_0_out>;
+		__dormant__ {
+			data-lanes = <1 2>;
+		};
+	};
+
+	fragment@4 {
+		target = <&aggr_in0>;
+		__dormant__ {
+			data-lanes = <1 2>;
+		};
+	};
+
+	fragment@5 {
+		target = <&imx258_0_out>;
+		__dormant__ {
+			data-lanes = <1 2 3 4>;
+		};
+	};
+
+	fragment@6 {
+		target = <&aggr_in0>;
+		__dormant__ {
+			data-lanes = <1 2 3 4>;
+		};
+	};
+
+	fragment@7 {
+		target = <&imx258_1_out>;
+		__dormant__ {
+			data-lanes = <1 2>;
+		};
+	};
+
+	fragment@8 {
+		target = <&aggr_in1>;
+		__dormant__ {
+			data-lanes = <1 2>;
+		};
+	};
+
+	fragment@9 {
+		target = <&imx258_1_out>;
+		__dormant__ {
+			data-lanes = <1 2 3 4>;
+		};
+	};
+
+	fragment@10 {
+		target = <&aggr_in1>;
+		__dormant__ {
+			data-lanes = <1 2 3 4>;
+		};
+	};
+
+	fragment@11 {
+		target = <&aggr_out>;
+		__dormant__ {
+			data-lanes = <1 2>;
+		};
+	};
+
+	fragment@12 {
+		target = <&csi0_ep>;
+		__dormant__ {
+			data-lanes = <1 2>;
+		};
+	};
+
+	fragment@13 {
+		target = <&aggr_out>;
+		__dormant__ {
+			data-lanes = <1 2 3 4>;
+		};
+	};
+
+	fragment@14 {
+		target = <&csi0_ep>;
+		__dormant__ {
+			data-lanes = <1 2 3 4>;
+		};
+	};
+
+	__overrides__ {
+		vc0 = <&aggr_in0>,"lsc,virtual-channel:0";
+		vc1 = <&aggr_in1>,"lsc,virtual-channel:0";
+		cam0_2lane = <0>,"+3+4-5-6";
+		cam0_4lane = <0>,"-3-4+5+6";
+		cam1_2lane = <0>,"+7+8-9-10";
+		cam1_4lane = <0>,"-7-8+9+10";
+		aggr_2lane = <0>,"+11+12-13-14";
+		aggr_4lane = <0>,"-11-12+13+14";
+		cam0_link_freq = <&imx258_0_out>,"link-frequencies#0";
+		cam1_link_freq = <&imx258_1_out>,"link-frequencies#0";
+		aggr_link_freq = <&aggr_out>,"link-frequencies#0";
+	};
+};

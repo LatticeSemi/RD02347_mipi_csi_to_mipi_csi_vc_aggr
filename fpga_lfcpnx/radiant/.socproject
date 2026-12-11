@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<propelProject>
+    <builder-resource>
+        <socProject sbxfile="./mipi_csi_to_mipi_csi_vc_aggr/mipi_csi_to_mipi_csi_vc_aggr.sbx" />
+        <verifyProject sbxfile="./verification/mipi_csi_to_mipi_csi_vc_aggr_v.sbx" />
+    </builder-resource>
+    <builderInfo version="2026.1.1.2609180234" />
+</propelProject>

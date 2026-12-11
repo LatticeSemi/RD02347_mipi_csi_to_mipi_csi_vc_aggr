@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RadiantProject version="4.2" radiant="2026.1.1.229.0" title="mipi_csi_to_mipi_csi_vc_aggr" device="LFCPNX-100-9LFG672C" performance_grade="9_High-Performance_1.0V" family_int="jd5d00" device_int="jd5d80" package_int="LFG672" operation_int="COM" speed_int="12" default_implementation="impl_1">
+    <Options/>
+    <Implementation title="impl_1" dir="impl_1" description="impl_1" synthesis="synplify" default_strategy="Strategy1">
+        <Options def_top="mipi_csi_to_mipi_csi_vc_aggr">
+            <Option name="include path" value="."/>
+            <Option name="top" value="mipi_csi_to_mipi_csi_vc_aggr"/>
+        </Options>
+        <Source name="propelbld_mipi_csi_to_mipi_csi_vc_aggr/lib/latticesemi.com/module/rs_60mhz/1.1.0/rs_60mhz.ipx" type="IPX_Module" type_short="IPX">
+            <Options/>
+        </Source>
+        <Source name="propelbld_mipi_csi_to_mipi_csi_vc_aggr/lib/latticesemi.com/ip/i2c_tgt0/2.6.0/i2c_tgt0.ipx" type="IPX_Module" type_short="IPX">
+            <Options/>
+        </Source>
+        <Source name="propelbld_mipi_csi_to_mipi_csi_vc_aggr/lib/latticesemi_custom/ip/i2c_mux_1to2/1.0.0/i2c_mux_1to2.ipx" type="IPX_Module" type_short="IPX">
+            <Options/>
+        </Source>
+        <Source name="propelbld_mipi_csi_to_mipi_csi_vc_aggr/lib/latticesemi.com/module/rs_125mhz/1.1.0/rs_125mhz.ipx" type="IPX_Module" type_short="IPX">
+            <Options/>
+        </Source>
+        <Source name="propelbld_mipi_csi_to_mipi_csi_vc_aggr/mipi_csi_to_mipi_csi_vc_aggr.v" type="Verilog" type_short="Verilog">
+            <Options top_module="mipi_csi_to_mipi_csi_vc_aggr"/>
+        </Source>
+        <Source name="propelbld_mipi_csi_to_mipi_csi_vc_aggr/lib/latticesemi.com/ip/mipi_csi_rx0/4.2.0/mipi_csi_rx0.ipx" type="IPX_Module" type_short="IPX">
+            <Options/>
+        </Source>
+        <Source name="propelbld_mipi_csi_to_mipi_csi_vc_aggr/lib/latticesemi.com/module/pll_multiclk/1.9.1/pll_multiclk.ipx" type="IPX_Module" type_short="IPX">
+            <Options/>
+        </Source>
+        <Source name="propelbld_mipi_csi_to_mipi_csi_vc_aggr/lib/latticesemi.com/ip/i2c_ctrl0/2.4.1/i2c_ctrl0.ipx" type="IPX_Module" type_short="IPX">
+            <Options/>
+        </Source>
+        <Source name="propelbld_mipi_csi_to_mipi_csi_vc_aggr/lib/latticesemi.com/ip/mipi_csi_tx0/4.2.0/mipi_csi_tx0.ipx" type="IPX_Module" type_short="IPX">
+            <Options/>
+        </Source>
+        <Source name="propelbld_mipi_csi_to_mipi_csi_vc_aggr/lib/latticesemi.com/module/pll_mck/1.9.1/pll_mck.ipx" type="IPX_Module" type_short="IPX">
+            <Options/>
+        </Source>
+        <Source name="propelbld_mipi_csi_to_mipi_csi_vc_aggr/lib/latticesemi.com/ip/i2c_ctrl1/2.4.1/i2c_ctrl1.ipx" type="IPX_Module" type_short="IPX">
+            <Options/>
+        </Source>
+        <Source name="propelbld_mipi_csi_to_mipi_csi_vc_aggr/lib/latticesemi_custom/ip/mipi_aggr_2to1/1.0.0/mipi_aggr_2to1.ipx" type="IPX_Module" type_short="IPX">
+            <Options/>
+        </Source>
+        <Source name="propelbld_mipi_csi_to_mipi_csi_vc_aggr/lib/latticesemi.com/ip/mipi_csi_rx1/4.2.0/mipi_csi_rx1.ipx" type="IPX_Module" type_short="IPX">
+            <Options/>
+        </Source>
+        <Source name="propelbld_mipi_csi_to_mipi_csi_vc_aggr/lib/latticesemi.com/module/rs_187p5mhz/1.1.0/rs_187p5mhz.ipx" type="IPX_Module" type_short="IPX">
+            <Options/>
+        </Source>
+        <Source name="propelbld_mipi_csi_to_mipi_csi_vc_aggr/lib/latticesemi_custom/ip/rst_debouncer/1.0.0/rst_debouncer.ipx" type="IPX_Module" type_short="IPX">
+            <Options/>
+        </Source>
+        <Source name="src/constraints/mipi_csi_to_mipi_csi_vc_aggr.pdc" type="Physical Constraints File" type_short="PDC">
+            <Options/>
+        </Source>
+    </Implementation>
+    <Strategy name="Strategy1" file="mipi_csi_to_mipi_csi_vc_aggr1.sty"/>
+</RadiantProject>

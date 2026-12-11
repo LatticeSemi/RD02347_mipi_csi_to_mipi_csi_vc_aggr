@@ -1,0 +1,1152 @@
+<?xml version="1.0" ?>
+<ipxact:design xmlns:ipxact="http://www.accellera.org/XMLSchema/IPXACT/1685-2014" xmlns:lattice="http://www.latticesemi.com/lattice" xmlns:lsccip="http://www.latticesemi.com/XMLSchema/Radiant/ip">
+    <ipxact:vendor>latticesemi_custom</ipxact:vendor>
+    <ipxact:library>ip</ipxact:library>
+    <ipxact:name>mipi_aggr_2to1</ipxact:name>
+    <ipxact:version>1.0.0</ipxact:version>
+    <ipxact:componentInstances>
+        <ipxact:componentInstance>
+            <ipxact:instanceName>mipi_mbsi_aggr_inst</ipxact:instanceName>
+            <ipxact:componentRef library="ip" name="mipi_mbsi_aggr" vendor="latticesemi_custom" version="1.0.0">
+                <ipxact:configurableElementValues>
+                    <ipxact:configurableElementValue referenceId="FAMILY">LFCPNX</ipxact:configurableElementValue>
+                    <ipxact:configurableElementValue referenceId="N_INPUTS">2</ipxact:configurableElementValue>
+                    <ipxact:configurableElementValue referenceId="DATA_WIDTH">32</ipxact:configurableElementValue>
+                    <ipxact:configurableElementValue referenceId="TUSER_WIDTH">78</ipxact:configurableElementValue>
+                    <ipxact:configurableElementValue referenceId="VC_BASE">0</ipxact:configurableElementValue>
+                    <ipxact:configurableElementValue referenceId="LINE_BUFFER_DEPTH0">1024</ipxact:configurableElementValue>
+                    <ipxact:configurableElementValue referenceId="LINE_BUFFER_DEPTH1">1024</ipxact:configurableElementValue>
+                    <ipxact:configurableElementValue referenceId="LINE_BUFFER_DEPTH2">2048</ipxact:configurableElementValue>
+                    <ipxact:configurableElementValue referenceId="LINE_BUFFER_DEPTH3">2048</ipxact:configurableElementValue>
+                    <ipxact:configurableElementValue referenceId="LINE_BUFFER_DEPTH4">2048</ipxact:configurableElementValue>
+                    <ipxact:configurableElementValue referenceId="LINE_BUFFER_DEPTH5">2048</ipxact:configurableElementValue>
+                    <ipxact:configurableElementValue referenceId="LINE_BUFFER_DEPTH6">2048</ipxact:configurableElementValue>
+                    <ipxact:configurableElementValue referenceId="LINE_BUFFER_DEPTH7">2048</ipxact:configurableElementValue>
+                    <ipxact:configurableElementValue referenceId="LINE_BUFFER_DEPTH8">2048</ipxact:configurableElementValue>
+                    <ipxact:configurableElementValue referenceId="LINE_BUFFER_DEPTH9">2048</ipxact:configurableElementValue>
+                    <ipxact:configurableElementValue referenceId="LINE_BUFFER_DEPTH10">2048</ipxact:configurableElementValue>
+                    <ipxact:configurableElementValue referenceId="LINE_BUFFER_DEPTH11">2048</ipxact:configurableElementValue>
+                    <ipxact:configurableElementValue referenceId="LINE_BUFFER_DEPTH12">2048</ipxact:configurableElementValue>
+                    <ipxact:configurableElementValue referenceId="LINE_BUFFER_DEPTH13">2048</ipxact:configurableElementValue>
+                    <ipxact:configurableElementValue referenceId="LINE_BUFFER_DEPTH14">2048</ipxact:configurableElementValue>
+                    <ipxact:configurableElementValue referenceId="LINE_BUFFER_DEPTH15">2048</ipxact:configurableElementValue>
+                </ipxact:configurableElementValues>
+            </ipxact:componentRef>
+        </ipxact:componentInstance>
+    </ipxact:componentInstances>
+    <ipxact:adHocConnections>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.arst_n</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="arst_n"/>
+                <ipxact:externalPortReference portRef="arst_n"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_byte_clk0</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_byte_clk0"/>
+                <ipxact:externalPortReference portRef="s_byte_clk0"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tvalid0</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tvalid0"/>
+                <ipxact:externalPortReference portRef="s_tvalid0"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tdata0.31:0</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tdata0">
+                    <ipxact:partSelect>
+                        <ipxact:range>
+                            <ipxact:left>31</ipxact:left>
+                            <ipxact:right>0</ipxact:right>
+                        </ipxact:range>
+                    </ipxact:partSelect>
+                </ipxact:internalPortReference>
+                <ipxact:externalPortReference portRef="s_tdata0">
+                    <ipxact:partSelect>
+                        <ipxact:range>
+                            <ipxact:left>31</ipxact:left>
+                            <ipxact:right>0</ipxact:right>
+                        </ipxact:range>
+                    </ipxact:partSelect>
+                </ipxact:externalPortReference>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tlast0</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tlast0"/>
+                <ipxact:externalPortReference portRef="s_tlast0"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tuser0.77:0</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tuser0">
+                    <ipxact:partSelect>
+                        <ipxact:range>
+                            <ipxact:left>77</ipxact:left>
+                            <ipxact:right>0</ipxact:right>
+                        </ipxact:range>
+                    </ipxact:partSelect>
+                </ipxact:internalPortReference>
+                <ipxact:externalPortReference portRef="s_tuser0">
+                    <ipxact:partSelect>
+                        <ipxact:range>
+                            <ipxact:left>77</ipxact:left>
+                            <ipxact:right>0</ipxact:right>
+                        </ipxact:range>
+                    </ipxact:partSelect>
+                </ipxact:externalPortReference>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tready0</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tready0"/>
+                <ipxact:externalPortReference portRef="s_tready0"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_overflow0</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_overflow0"/>
+                <ipxact:externalPortReference portRef="s_overflow0"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_byte_clk1</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_byte_clk1"/>
+                <ipxact:externalPortReference portRef="s_byte_clk1"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tvalid1</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tvalid1"/>
+                <ipxact:externalPortReference portRef="s_tvalid1"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tdata1.31:0</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tdata1">
+                    <ipxact:partSelect>
+                        <ipxact:range>
+                            <ipxact:left>31</ipxact:left>
+                            <ipxact:right>0</ipxact:right>
+                        </ipxact:range>
+                    </ipxact:partSelect>
+                </ipxact:internalPortReference>
+                <ipxact:externalPortReference portRef="s_tdata1">
+                    <ipxact:partSelect>
+                        <ipxact:range>
+                            <ipxact:left>31</ipxact:left>
+                            <ipxact:right>0</ipxact:right>
+                        </ipxact:range>
+                    </ipxact:partSelect>
+                </ipxact:externalPortReference>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tlast1</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tlast1"/>
+                <ipxact:externalPortReference portRef="s_tlast1"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tuser1.77:0</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tuser1">
+                    <ipxact:partSelect>
+                        <ipxact:range>
+                            <ipxact:left>77</ipxact:left>
+                            <ipxact:right>0</ipxact:right>
+                        </ipxact:range>
+                    </ipxact:partSelect>
+                </ipxact:internalPortReference>
+                <ipxact:externalPortReference portRef="s_tuser1">
+                    <ipxact:partSelect>
+                        <ipxact:range>
+                            <ipxact:left>77</ipxact:left>
+                            <ipxact:right>0</ipxact:right>
+                        </ipxact:range>
+                    </ipxact:partSelect>
+                </ipxact:externalPortReference>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tready1</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tready1"/>
+                <ipxact:externalPortReference portRef="s_tready1"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_overflow1</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_overflow1"/>
+                <ipxact:externalPortReference portRef="s_overflow1"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_byte_clk2</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_byte_clk2"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tvalid2</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tvalid2"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tdata2.31:0</ipxact:name>
+            <ipxact:tiedValue>32'b00000000000000000000000000000000</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tdata2">
+                    <ipxact:partSelect>
+                        <ipxact:range>
+                            <ipxact:left>31</ipxact:left>
+                            <ipxact:right>0</ipxact:right>
+                        </ipxact:range>
+                    </ipxact:partSelect>
+                </ipxact:internalPortReference>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tlast2</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tlast2"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tuser2.77:0</ipxact:name>
+            <ipxact:tiedValue>78'b000000000000000000000000000000000000000000000000000000000000000000000000000000</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tuser2">
+                    <ipxact:partSelect>
+                        <ipxact:range>
+                            <ipxact:left>77</ipxact:left>
+                            <ipxact:right>0</ipxact:right>
+                        </ipxact:range>
+                    </ipxact:partSelect>
+                </ipxact:internalPortReference>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tready2</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tready2"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_overflow2</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_overflow2"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_byte_clk3</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_byte_clk3"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tvalid3</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tvalid3"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tdata3.31:0</ipxact:name>
+            <ipxact:tiedValue>32'b00000000000000000000000000000000</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tdata3">
+                    <ipxact:partSelect>
+                        <ipxact:range>
+                            <ipxact:left>31</ipxact:left>
+                            <ipxact:right>0</ipxact:right>
+                        </ipxact:range>
+                    </ipxact:partSelect>
+                </ipxact:internalPortReference>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tlast3</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tlast3"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tuser3.77:0</ipxact:name>
+            <ipxact:tiedValue>78'b000000000000000000000000000000000000000000000000000000000000000000000000000000</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tuser3">
+                    <ipxact:partSelect>
+                        <ipxact:range>
+                            <ipxact:left>77</ipxact:left>
+                            <ipxact:right>0</ipxact:right>
+                        </ipxact:range>
+                    </ipxact:partSelect>
+                </ipxact:internalPortReference>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tready3</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tready3"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_overflow3</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_overflow3"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_byte_clk4</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_byte_clk4"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tvalid4</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tvalid4"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tdata4.31:0</ipxact:name>
+            <ipxact:tiedValue>32'b00000000000000000000000000000000</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tdata4">
+                    <ipxact:partSelect>
+                        <ipxact:range>
+                            <ipxact:left>31</ipxact:left>
+                            <ipxact:right>0</ipxact:right>
+                        </ipxact:range>
+                    </ipxact:partSelect>
+                </ipxact:internalPortReference>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tlast4</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tlast4"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tuser4.77:0</ipxact:name>
+            <ipxact:tiedValue>78'b000000000000000000000000000000000000000000000000000000000000000000000000000000</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tuser4">
+                    <ipxact:partSelect>
+                        <ipxact:range>
+                            <ipxact:left>77</ipxact:left>
+                            <ipxact:right>0</ipxact:right>
+                        </ipxact:range>
+                    </ipxact:partSelect>
+                </ipxact:internalPortReference>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tready4</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tready4"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_overflow4</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_overflow4"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_byte_clk5</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_byte_clk5"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tvalid5</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tvalid5"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tdata5.31:0</ipxact:name>
+            <ipxact:tiedValue>32'b00000000000000000000000000000000</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tdata5">
+                    <ipxact:partSelect>
+                        <ipxact:range>
+                            <ipxact:left>31</ipxact:left>
+                            <ipxact:right>0</ipxact:right>
+                        </ipxact:range>
+                    </ipxact:partSelect>
+                </ipxact:internalPortReference>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tlast5</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tlast5"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tuser5.77:0</ipxact:name>
+            <ipxact:tiedValue>78'b000000000000000000000000000000000000000000000000000000000000000000000000000000</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tuser5">
+                    <ipxact:partSelect>
+                        <ipxact:range>
+                            <ipxact:left>77</ipxact:left>
+                            <ipxact:right>0</ipxact:right>
+                        </ipxact:range>
+                    </ipxact:partSelect>
+                </ipxact:internalPortReference>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tready5</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tready5"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_overflow5</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_overflow5"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_byte_clk6</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_byte_clk6"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tvalid6</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tvalid6"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tdata6.31:0</ipxact:name>
+            <ipxact:tiedValue>32'b00000000000000000000000000000000</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tdata6">
+                    <ipxact:partSelect>
+                        <ipxact:range>
+                            <ipxact:left>31</ipxact:left>
+                            <ipxact:right>0</ipxact:right>
+                        </ipxact:range>
+                    </ipxact:partSelect>
+                </ipxact:internalPortReference>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tlast6</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tlast6"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tuser6.77:0</ipxact:name>
+            <ipxact:tiedValue>78'b000000000000000000000000000000000000000000000000000000000000000000000000000000</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tuser6">
+                    <ipxact:partSelect>
+                        <ipxact:range>
+                            <ipxact:left>77</ipxact:left>
+                            <ipxact:right>0</ipxact:right>
+                        </ipxact:range>
+                    </ipxact:partSelect>
+                </ipxact:internalPortReference>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tready6</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tready6"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_overflow6</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_overflow6"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_byte_clk7</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_byte_clk7"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tvalid7</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tvalid7"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tdata7.31:0</ipxact:name>
+            <ipxact:tiedValue>32'b00000000000000000000000000000000</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tdata7">
+                    <ipxact:partSelect>
+                        <ipxact:range>
+                            <ipxact:left>31</ipxact:left>
+                            <ipxact:right>0</ipxact:right>
+                        </ipxact:range>
+                    </ipxact:partSelect>
+                </ipxact:internalPortReference>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tlast7</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tlast7"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tuser7.77:0</ipxact:name>
+            <ipxact:tiedValue>78'b000000000000000000000000000000000000000000000000000000000000000000000000000000</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tuser7">
+                    <ipxact:partSelect>
+                        <ipxact:range>
+                            <ipxact:left>77</ipxact:left>
+                            <ipxact:right>0</ipxact:right>
+                        </ipxact:range>
+                    </ipxact:partSelect>
+                </ipxact:internalPortReference>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tready7</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tready7"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_overflow7</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_overflow7"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_byte_clk8</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_byte_clk8"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tvalid8</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tvalid8"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tdata8.31:0</ipxact:name>
+            <ipxact:tiedValue>32'b00000000000000000000000000000000</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tdata8">
+                    <ipxact:partSelect>
+                        <ipxact:range>
+                            <ipxact:left>31</ipxact:left>
+                            <ipxact:right>0</ipxact:right>
+                        </ipxact:range>
+                    </ipxact:partSelect>
+                </ipxact:internalPortReference>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tlast8</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tlast8"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tuser8.77:0</ipxact:name>
+            <ipxact:tiedValue>78'b000000000000000000000000000000000000000000000000000000000000000000000000000000</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tuser8">
+                    <ipxact:partSelect>
+                        <ipxact:range>
+                            <ipxact:left>77</ipxact:left>
+                            <ipxact:right>0</ipxact:right>
+                        </ipxact:range>
+                    </ipxact:partSelect>
+                </ipxact:internalPortReference>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tready8</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tready8"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_overflow8</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_overflow8"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_byte_clk9</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_byte_clk9"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tvalid9</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tvalid9"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tdata9.31:0</ipxact:name>
+            <ipxact:tiedValue>32'b00000000000000000000000000000000</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tdata9">
+                    <ipxact:partSelect>
+                        <ipxact:range>
+                            <ipxact:left>31</ipxact:left>
+                            <ipxact:right>0</ipxact:right>
+                        </ipxact:range>
+                    </ipxact:partSelect>
+                </ipxact:internalPortReference>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tlast9</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tlast9"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tuser9.77:0</ipxact:name>
+            <ipxact:tiedValue>78'b000000000000000000000000000000000000000000000000000000000000000000000000000000</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tuser9">
+                    <ipxact:partSelect>
+                        <ipxact:range>
+                            <ipxact:left>77</ipxact:left>
+                            <ipxact:right>0</ipxact:right>
+                        </ipxact:range>
+                    </ipxact:partSelect>
+                </ipxact:internalPortReference>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tready9</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tready9"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_overflow9</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_overflow9"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_byte_clk10</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_byte_clk10"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tvalid10</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tvalid10"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tdata10.31:0</ipxact:name>
+            <ipxact:tiedValue>32'b00000000000000000000000000000000</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tdata10">
+                    <ipxact:partSelect>
+                        <ipxact:range>
+                            <ipxact:left>31</ipxact:left>
+                            <ipxact:right>0</ipxact:right>
+                        </ipxact:range>
+                    </ipxact:partSelect>
+                </ipxact:internalPortReference>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tlast10</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tlast10"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tuser10.77:0</ipxact:name>
+            <ipxact:tiedValue>78'b000000000000000000000000000000000000000000000000000000000000000000000000000000</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tuser10">
+                    <ipxact:partSelect>
+                        <ipxact:range>
+                            <ipxact:left>77</ipxact:left>
+                            <ipxact:right>0</ipxact:right>
+                        </ipxact:range>
+                    </ipxact:partSelect>
+                </ipxact:internalPortReference>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tready10</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tready10"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_overflow10</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_overflow10"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_byte_clk11</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_byte_clk11"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tvalid11</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tvalid11"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tdata11.31:0</ipxact:name>
+            <ipxact:tiedValue>32'b00000000000000000000000000000000</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tdata11">
+                    <ipxact:partSelect>
+                        <ipxact:range>
+                            <ipxact:left>31</ipxact:left>
+                            <ipxact:right>0</ipxact:right>
+                        </ipxact:range>
+                    </ipxact:partSelect>
+                </ipxact:internalPortReference>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tlast11</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tlast11"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tuser11.77:0</ipxact:name>
+            <ipxact:tiedValue>78'b000000000000000000000000000000000000000000000000000000000000000000000000000000</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tuser11">
+                    <ipxact:partSelect>
+                        <ipxact:range>
+                            <ipxact:left>77</ipxact:left>
+                            <ipxact:right>0</ipxact:right>
+                        </ipxact:range>
+                    </ipxact:partSelect>
+                </ipxact:internalPortReference>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tready11</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tready11"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_overflow11</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_overflow11"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_byte_clk12</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_byte_clk12"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tvalid12</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tvalid12"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tdata12.31:0</ipxact:name>
+            <ipxact:tiedValue>32'b00000000000000000000000000000000</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tdata12">
+                    <ipxact:partSelect>
+                        <ipxact:range>
+                            <ipxact:left>31</ipxact:left>
+                            <ipxact:right>0</ipxact:right>
+                        </ipxact:range>
+                    </ipxact:partSelect>
+                </ipxact:internalPortReference>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tlast12</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tlast12"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tuser12.77:0</ipxact:name>
+            <ipxact:tiedValue>78'b000000000000000000000000000000000000000000000000000000000000000000000000000000</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tuser12">
+                    <ipxact:partSelect>
+                        <ipxact:range>
+                            <ipxact:left>77</ipxact:left>
+                            <ipxact:right>0</ipxact:right>
+                        </ipxact:range>
+                    </ipxact:partSelect>
+                </ipxact:internalPortReference>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tready12</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tready12"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_overflow12</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_overflow12"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_byte_clk13</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_byte_clk13"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tvalid13</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tvalid13"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tdata13.31:0</ipxact:name>
+            <ipxact:tiedValue>32'b00000000000000000000000000000000</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tdata13">
+                    <ipxact:partSelect>
+                        <ipxact:range>
+                            <ipxact:left>31</ipxact:left>
+                            <ipxact:right>0</ipxact:right>
+                        </ipxact:range>
+                    </ipxact:partSelect>
+                </ipxact:internalPortReference>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tlast13</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tlast13"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tuser13.77:0</ipxact:name>
+            <ipxact:tiedValue>78'b000000000000000000000000000000000000000000000000000000000000000000000000000000</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tuser13">
+                    <ipxact:partSelect>
+                        <ipxact:range>
+                            <ipxact:left>77</ipxact:left>
+                            <ipxact:right>0</ipxact:right>
+                        </ipxact:range>
+                    </ipxact:partSelect>
+                </ipxact:internalPortReference>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tready13</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tready13"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_overflow13</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_overflow13"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_byte_clk14</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_byte_clk14"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tvalid14</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tvalid14"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tdata14.31:0</ipxact:name>
+            <ipxact:tiedValue>32'b00000000000000000000000000000000</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tdata14">
+                    <ipxact:partSelect>
+                        <ipxact:range>
+                            <ipxact:left>31</ipxact:left>
+                            <ipxact:right>0</ipxact:right>
+                        </ipxact:range>
+                    </ipxact:partSelect>
+                </ipxact:internalPortReference>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tlast14</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tlast14"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tuser14.77:0</ipxact:name>
+            <ipxact:tiedValue>78'b000000000000000000000000000000000000000000000000000000000000000000000000000000</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tuser14">
+                    <ipxact:partSelect>
+                        <ipxact:range>
+                            <ipxact:left>77</ipxact:left>
+                            <ipxact:right>0</ipxact:right>
+                        </ipxact:range>
+                    </ipxact:partSelect>
+                </ipxact:internalPortReference>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tready14</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tready14"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_overflow14</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_overflow14"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_byte_clk15</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_byte_clk15"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tvalid15</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tvalid15"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tdata15.31:0</ipxact:name>
+            <ipxact:tiedValue>32'b00000000000000000000000000000000</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tdata15">
+                    <ipxact:partSelect>
+                        <ipxact:range>
+                            <ipxact:left>31</ipxact:left>
+                            <ipxact:right>0</ipxact:right>
+                        </ipxact:range>
+                    </ipxact:partSelect>
+                </ipxact:internalPortReference>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tlast15</ipxact:name>
+            <ipxact:tiedValue>1'b0</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tlast15"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tuser15.77:0</ipxact:name>
+            <ipxact:tiedValue>78'b000000000000000000000000000000000000000000000000000000000000000000000000000000</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tuser15">
+                    <ipxact:partSelect>
+                        <ipxact:range>
+                            <ipxact:left>77</ipxact:left>
+                            <ipxact:right>0</ipxact:right>
+                        </ipxact:range>
+                    </ipxact:partSelect>
+                </ipxact:internalPortReference>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_tready15</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_tready15"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.s_overflow15</ipxact:name>
+            <ipxact:tiedValue>open</ipxact:tiedValue>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="s_overflow15"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.m_byte_clk</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="m_byte_clk"/>
+                <ipxact:externalPortReference portRef="m_byte_clk"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.m_tvalid</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="m_tvalid"/>
+                <ipxact:externalPortReference portRef="m_tvalid"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.m_tdata.31:0</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="m_tdata">
+                    <ipxact:partSelect>
+                        <ipxact:range>
+                            <ipxact:left>31</ipxact:left>
+                            <ipxact:right>0</ipxact:right>
+                        </ipxact:range>
+                    </ipxact:partSelect>
+                </ipxact:internalPortReference>
+                <ipxact:externalPortReference portRef="m_tdata">
+                    <ipxact:partSelect>
+                        <ipxact:range>
+                            <ipxact:left>31</ipxact:left>
+                            <ipxact:right>0</ipxact:right>
+                        </ipxact:range>
+                    </ipxact:partSelect>
+                </ipxact:externalPortReference>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.m_tuser.77:0</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="m_tuser">
+                    <ipxact:partSelect>
+                        <ipxact:range>
+                            <ipxact:left>77</ipxact:left>
+                            <ipxact:right>0</ipxact:right>
+                        </ipxact:range>
+                    </ipxact:partSelect>
+                </ipxact:internalPortReference>
+                <ipxact:externalPortReference portRef="m_tuser">
+                    <ipxact:partSelect>
+                        <ipxact:range>
+                            <ipxact:left>77</ipxact:left>
+                            <ipxact:right>0</ipxact:right>
+                        </ipxact:range>
+                    </ipxact:partSelect>
+                </ipxact:externalPortReference>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.m_tlast</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="m_tlast"/>
+                <ipxact:externalPortReference portRef="m_tlast"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+        <ipxact:adHocConnection>
+            <ipxact:name>mipi_aggr_2to1.m_tready</ipxact:name>
+            <ipxact:portReferences>
+                <ipxact:internalPortReference componentRef="mipi_aggr_2to1" portRef="m_tready"/>
+                <ipxact:externalPortReference portRef="m_tready"/>
+            </ipxact:portReferences>
+        </ipxact:adHocConnection>
+    </ipxact:adHocConnections>
+</ipxact:design>
